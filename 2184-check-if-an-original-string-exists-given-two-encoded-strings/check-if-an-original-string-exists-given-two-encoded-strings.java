@@ -5,7 +5,6 @@ class Solution {
     public boolean possiblyEquals(String s1, String s2) {
         n1 = s1.length();
         n2 = s2.length();
-        // diff is in [-999, 999], shifted by +1000 -> [1, 1999]
         memo = new byte[n1 + 1][n2 + 1][2000];
         return dfs(s1, s2, 0, 0, 0);
     }
